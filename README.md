@@ -1,2 +1,2 @@
 # HawksAuditor
-Learning Auditing &amp; Security Researcher
+Learning Smart Contract Auditing &amp; Security Researcher
